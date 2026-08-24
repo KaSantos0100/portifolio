@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Portfólio da Karina</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <script src="./assets/js/script.js" id="tailwind-config"></script>
+</head>
+
+<body
+    class="bg-blue-100 text-on-background font-body-md antialiased hero-pattern selection:bg-primary-container selection:text-on-primary-container">
+    <!-- TopNavBar -->
+    <nav
+        class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-sm border-b border-outline-variant/30 dark:border-outline/20">
+        <div class="flex justify-between items-center max-w-container-max mx-auto px-gutter h-20">
+            <a class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary flex items-center gap-2"
+                href="#">
+                Portfólio da Karina
+            </a>
+            <div class="hidden md:flex gap-md items-center">
+                <a class="text-primary dark:text-inverse-primary font-bold border-b-2 border-primary pb-1 Headlines: font-headline-md text-headline-md. Labels: font-label-md text-label-md hover:text-primary dark:hover:text-inverse-primary transition-all scale-95 transition-transform"
+                    href="#inicio">Início</a>
+                <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200 Headlines: font-headline-md text-headline-md. Labels: font-label-md text-label-md hover:text-primary dark:hover:text-inverse-primary transition-all"
+                    href="#sobre">Sobre</a>
+                <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200 Headlines: font-headline-md text-headline-md. Labels: font-label-md text-label-md hover:text-primary dark:hover:text-inverse-primary transition-all"
+                    href="#habilidades">Habilidades</a>
+                <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200 Headlines: font-headline-md text-headline-md. Labels: font-label-md text-label-md hover:text-primary dark:hover:text-inverse-primary transition-all"
+                    href="#projetos">Projetos</a>
+                <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200 Headlines: font-headline-md text-headline-md. Labels: font-label-md text-label-md hover:text-primary dark:hover:text-inverse-primary transition-all"
+                    href="#contato">Contato</a>
+            </div>
+            <div class="hidden md:block">
+                <a class="inline-flex items-center justify-center px-6 py-2.5 bg-primary text-on-primary font-label-md text-label-md rounded-full hover:bg-on-primary-fixed-variant transition-colors shadow-sm shadow-primary/20"
+                    href="#contato">
+                    Vamos conversar
+                </a>
+            </div>
+            <button class="md:hidden text-primary">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">menu</span>
+            </button>
+        </div>
+    </nav>
+    <!-- Main Content Canvas -->
+    <main class="pt-32 pb-xl">
+        <!-- Hero Section -->
+        <section class="max-w-container-max mx-auto px-gutter md:px-xl mb-xl" id="inicio">
+            <div
+                class="bg-surface-container-lowest rounded-2xl p-lg md:p-xl shadow-lg shadow-primary/5 border border-primary-fixed/30 flex flex-col lg:flex-row items-center gap-xl relative overflow-hidden">
+                <!-- Decorative Blur -->
+                <div
+                    class="absolute -top-40 -left-40 w-96 h-96 bg-secondary-fixed-dim/20 rounded-full blur-3xl pointer-events-none">
+                </div>
+                <div class="flex-1 z-10">
+                    <div
+                        class="inline-flex items-center gap-2 text-primary font-label-md text-label-md mb-4 bg-primary-fixed/50 px-4 py-2 rounded-full">
+                        <span class="material-symbols-outlined text-sm">waving_hand</span>
+                        Olá, eu sou a Karina!
+                    </div>
+                    <h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface mb-6">
+                        Desenvolvedora Full Stack
+                    </h1>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-2xl">
+                        Busco uma oportunidade onde possa aplicar minhas competências técnicas e interpessoais — como organização, raciocínio lógico e colaboração — para contribuir com o desenvolvimento de soluções eficientes e inovadoras.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a class="inline-flex items-center justify-center px-8 py-3 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-on-primary-fixed-variant transition-colors shadow-md shadow-primary/20"
+                            href="#contato">
+                            Vamos conversar
+                        </a>
+                        <a class="inline-flex items-center justify-center px-8 py-3 bg-transparent text-primary font-label-md text-label-md rounded-lg border-2 border-primary hover:bg-primary-fixed/20 transition-colors"
+                            href="#sobre">
+                            Saiba Mais...
+                        </a>
+                    </div>
+                </div>
+                <div class="flex-1 w-full max-w-md lg:max-w-none z-10 relative">
+                    <!-- The user asked to use the specific placeholder for the image -->
+                    <img alt="Ilustração da Mila, Desenvolvedora"
+                        class="w-full h-auto rounded-xl object-cover shadow-2xl shadow-primary/10 border-4 border-surface-container-lowest"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUscAbXpOvb2RxjcoMXP6H8rLPyM96SDnSbrYHhZb85mkiFkCt4VipmJ9IKZMy9EaMoHc-8Am4xSMjFHOahlIqIFuO2P-NGgjAuIPRGZWNLvdvTKjPssxAOL_7myJ4qGjEoh3rWwlei_hXRxDIUIyk1ax9ua2gr5jkRzqX8sj1hdNYOZ2hmMmFiYq0gXEJNpRaIu61HDqKvw7uqW2ibPparyYDxnnFh10Sy8yIbFnmwGZPQwJGpD91b8fLrbALO4yqH8I" />
+                </div>
+            </div>
+        </section>
+        <!-- Habilidades Section -->
+        <section class="max-w-container-max mx-auto px-gutter md:px-xl mb-xl pt-xl" id="habilidades">
+            <div class="text-center mb-12">
+                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-4">Tech Stack
+                    &amp; Habilidades</h2>
+                <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Ferramentas e tecnologias
+                    que utilizo para construir aplicações escaláveis e performáticas.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-4 max-w-4xl mx-auto">
+                <!-- Badges -->
+                <div
+                    class="bg-white border border-primary-fixed text-primary px-6 py-3 rounded-full flex items-center gap-3 shadow-sm hover:scale-105 transition-transform cursor-default">
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">terminal</span>
+                    <span class="font-label-md text-label-md">Java</span>
+                </div>
+                <div
+                    class="bg-white border border-primary-fixed text-primary px-6 py-3 rounded-full flex items-center gap-3 shadow-sm hover:scale-105 transition-transform cursor-default">
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">terminal</span>
+                    <span class="font-label-md text-label-md">PHP</span>
+                </div>
+                <div
+                    class="bg-white border border-primary-fixed text-primary px-6 py-3 rounded-full flex items-center gap-3 shadow-sm hover:scale-105 transition-transform cursor-default">
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">terminal</span>
+                    <span class="font-label-md text-label-md">C++</span>
+                </div>
+                <div
+                    class="bg-white border border-primary-fixed text-primary px-6 py-3 rounded-full flex items-center gap-3 shadow-sm hover:scale-105 transition-transform cursor-default">
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">javascript</span>
+                    <span class="font-label-md text-label-md">JavaScript</span>
+                </div>
+                <div
+                    class="bg-white border border-primary-fixed text-primary px-6 py-3 rounded-full flex items-center gap-3 shadow-sm hover:scale-105 transition-transform cursor-default">
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">javascript</span>
+                    <span class="font-label-md text-label-md">Python</span>
+                </div>
+                <div
+                    class="bg-white border border-primary-fixed text-primary px-6 py-3 rounded-full flex items-center gap-3 shadow-sm hover:scale-105 transition-transform cursor-default">
+                    <span class="material-symbols-outlined"
+                        style="font-variation-settings: 'FILL' 1;">code_blocks</span>
+                    <span class="font-label-md text-label-md">React</span>
+                </div>
+                <div
+                    class="bg-white border border-primary-fixed text-primary px-6 py-3 rounded-full flex items-center gap-3 shadow-sm hover:scale-105 transition-transform cursor-default">
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">database</span>
+                    <span class="font-label-md text-label-md">SQL</span>
+                </div>
+                <div
+                    class="bg-white border border-primary-fixed text-primary px-6 py-3 rounded-full flex items-center gap-3 shadow-sm hover:scale-105 transition-transform cursor-default">
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">commit</span>
+                    <span class="font-label-md text-label-md">Git</span>
+                </div>
+                <div
+                    class="bg-white border border-primary-fixed text-primary px-6 py-3 rounded-full flex items-center gap-3 shadow-sm hover:scale-105 transition-transform cursor-default">
+                    <span class="material-symbols-outlined"
+                        style="font-variation-settings: 'FILL' 1;">developer_mode</span>
+                    <span class="font-label-md text-label-md">VS Code</span>
+                </div>
+                <div
+                    class="bg-white border border-primary-fixed text-primary px-6 py-3 rounded-full flex items-center gap-3 shadow-sm hover:scale-105 transition-transform cursor-default">
+                    <span class="material-symbols-outlined"
+                        style="font-variation-settings: 'FILL' 1;">deployed_code</span>
+                    <span class="font-label-md text-label-md">Docker</span>
+                </div>
+                <div
+                    class="bg-white border border-primary-fixed text-primary px-6 py-3 rounded-full flex items-center gap-3 shadow-sm hover:scale-105 transition-transform cursor-default">
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">api</span>
+                    <span class="font-label-md text-label-md">REST APIs</span>
+                </div>
+            </div>
+        </section>
+        <!-- Projetos Section -->
+        <section class="max-w-container-max mx-auto px-gutter md:px-xl mb-xl pt-xl" id="projetos">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-2">
+                        Projetos em Destaque</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Alguns dos meus trabalhos recentes no
+                        GitHub.</p>
+                </div>
+                <a class="hidden md:inline-flex items-center gap-2 text-primary font-label-md text-label-md hover:text-on-primary-fixed-variant transition-colors group"
+                    href="#">
+                    Ver todos no GitHub
+                    <span
+                        class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                </a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div
+                    class="bg-surface-container-lowest rounded-2xl p-6 shadow-md shadow-primary/5 border border-primary-fixed/20 flex flex-col h-full hover:shadow-lg hover:shadow-primary/10 transition-shadow">
+                    <div class="h-48 rounded-xl bg-surface-container-high mb-6 overflow-hidden relative group">
+                        <div class="bg-cover bg-center w-full h-full transform group-hover:scale-105 transition-transform duration-500"
+                            data-alt="A clean, modern dashboard interface for a healthcare application, showing patient statistics and colorful charts on a soft white background. The aesthetic is bright, using crimson and pink accents, representing a sleek tech-focused UI design in a professional context."
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCY6fXbczOkqXreav6Zo-61XY8zR6fkPN8Cxh9pLbj5DUqloli1jLn8sRid8PFeHSi3msjWy68afJmo26txSDQTUYn_K6HGZ8WeF3zN_aCEJ0BkPgUabdmnh30_RlrBT_i-W4N9_ElHyyi5rYP0sddYybclsqLDZRpC67VluKPh19mR3Y0u4OObr_66uDkSwhuBVi91XkBgsWwOjVx2X3tgbh9ORRXD7NdFTN5xTVIDDuD_3yCokXvhow')">
+                        </div>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Cantina Fácil</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+                        Sistema focado em automatização no gerenciamento de créditos e visa facilitar o acompanhamento de consumo.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span
+                            class="px-3 py-1 bg-surface-variant text-on-surface-variant rounded-md font-label-md text-[12px]">Java</span>
+                        <span
+                            class="px-3 py-1 bg-surface-variant text-on-surface-variant rounded-md font-label-md text-[12px]">Spring
+                            Boot</span>
+                        <span
+                            class="px-3 py-1 bg-surface-variant text-on-surface-variant rounded-md font-label-md text-[12px]">React</span>
+                        <span
+                            class="px-3 py-1 bg-surface-variant text-on-surface-variant rounded-md font-label-md text-[12px]">PostgreSQL</span>
+                    </div>
+                    <a class="inline-flex items-center justify-center w-full px-4 py-2 bg-transparent text-primary font-label-md text-label-md rounded-lg border border-primary hover:bg-primary-fixed/20 transition-colors gap-2"
+                        href="#">
+                        <span class="material-symbols-outlined text-sm">code</span>
+                        Ver Repositório
+                    </a>
+                </div>
+                <!-- Project Card 2 -->
+                <div
+                    class="bg-surface-container-lowest rounded-2xl p-6 shadow-md shadow-primary/5 border border-primary-fixed/20 flex flex-col h-full hover:shadow-lg hover:shadow-primary/10 transition-shadow">
+                    <div class="h-48 rounded-xl bg-surface-container-high mb-6 overflow-hidden group">
+                        <div class="bg-cover bg-center w-full h-full transform group-hover:scale-105 transition-transform duration-500"
+                            data-alt="A vibrant e-commerce mobile app layout presented on an isometric grid. The UI features soft rounded edges, product cards with subtle drop shadows, and a bright, inviting color palette centered around deep crimson and light pink hues, highlighting modern front-end web design."
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCyaUi4i--kWuua9S2M_ThbHvKNO5iIE2vSaEfAQcomI1907HVVyCnzQgLkGPl3eiywa_Q7voEG0GKQtsgWYgM345YtjpobY-yP5ZOrwHHFmKIRNXt7EZBUWncd1vNI3Gs5elj4h_YZtolfltn28MupRWT_A4p6K915vcj-zAGXNDM3uNCJIlh3lXFu9_ZEa8fmC-tQV5T1kXvPbxQ6klnrvKbDE8l1QzuALkfqx437WaZI5T3OcJeoyA')">
+                        </div>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Rótus</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+                        Aplicação para nutricionistas, professores e estudantes que auxilia na precificação de produtos, elaboração de fichas técnicas e geração de rotulagem nutricional conforme a IN nº 75/2020 da ANVISA.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span
+                            class="px-3 py-1 bg-surface-variant text-on-surface-variant rounded-md font-label-md text-[12px]">React</span>
+                        <span
+                            class="px-3 py-1 bg-surface-variant text-on-surface-variant rounded-md font-label-md text-[12px]">Python</span>
+                        <span
+                            class="px-3 py-1 bg-surface-variant text-on-surface-variant rounded-md font-label-md text-[12px]">Django</span>
+                        <span
+                            class="px-3 py-1 bg-surface-variant text-on-surface-variant rounded-md font-label-md text-[12px]">MongoDB</span>
+                    </div>
+                    <a class="inline-flex items-center justify-center w-full px-4 py-2 bg-transparent text-primary font-label-md text-label-md rounded-lg border border-primary hover:bg-primary-fixed/20 transition-colors gap-2"
+                        href="#">
+                        <span class="material-symbols-outlined text-sm">code</span>
+                        Ver Repositório
+                    </a>
+                </div>
+                <!-- Project Card 3 -->
+                <div
+                    class="bg-surface-container-lowest rounded-2xl p-6 shadow-md shadow-primary/5 border border-primary-fixed/20 flex flex-col h-full hover:shadow-lg hover:shadow-primary/10 transition-shadow">
+                    <div class="h-48 rounded-xl bg-surface-container-high mb-6 overflow-hidden group">
+                        <div class="bg-cover bg-center w-full h-full transform group-hover:scale-105 transition-transform duration-500"
+                            data-alt="A highly detailed data visualization dashboard displayed on a sleek monitor. The screen shows complex network graphs and real-time metrics in a clean, soft-minimalist style. The color scheme features white backgrounds with crisp, energetic red and soft pink data lines, embodying technical sophistication."
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAMVRhaw_bKAt0zB9dAz4fNQ1SdNt_EWopDvCFRARVYswWmHKtpzYD2d9VgQa9xBJ1tacYML3nk0_U0I9MOToDYUvGGqwM-2VkmSFFMjsuma9ZE2giyNpsv6fpaKXMI0wUYMemNNWD5PJCdYoAXmKuApk3hxcylPPUwT-loQltLEcaUKW-mSVDIzGWTio3Y0dgtg5LJU4FMnj79LfyB2Mgn0eSFzDx1OCcXa5oqq1rN3LTUefeJVLLXjA')">
+                        </div>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">AdvoTech</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+                        Sistema personalizado para gerenciamento de tarefas e compromissos, desenvolvido com foco em produtividade, organização e experiência do usuário.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span
+                            class="px-3 py-1 bg-surface-variant text-on-surface-variant rounded-md font-label-md text-[12px]">PHP</span>
+                        <span
+                            class="px-3 py-1 bg-surface-variant text-on-surface-variant rounded-md font-label-md text-[12px]">MySQL</span>
+                    </div>
+                    <a class="inline-flex items-center justify-center w-full px-4 py-2 bg-transparent text-primary font-label-md text-label-md rounded-lg border border-primary hover:bg-primary-fixed/20 transition-colors gap-2"
+                        href="#">
+                        <span class="material-symbols-outlined text-sm">code</span>
+                        Ver Repositório
+                    </a>
+                </div>
+            </div>
+            <div class="mt-8 text-center md:hidden">
+                <a class="inline-flex items-center gap-2 text-primary font-label-md text-label-md hover:text-on-primary-fixed-variant transition-colors"
+                    href="#">
+                    Ver todos no GitHub
+                    <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+            </div>
+        </section>
+        <!-- Sobre & Contato (Bento Grid Style) -->
+        <section class="max-w-container-max mx-auto px-gutter md:px-xl pt-xl pb-12" id="sobre">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Sobre Bento Box -->
+                <div
+                    class="lg:col-span-2 bg-primary text-on-primary rounded-2xl p-8 md:p-12 shadow-lg shadow-primary/20 relative overflow-hidden">
+                    <!-- Abstract Background pattern -->
+                    <div
+                        class="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiPgo8cmVjdCB3aWR0aD0iOCIgaGVpZ2h0PSI4IiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9IjAuMSI+PC9yZWN0Pgo8cGF0aCBkPSJNMCAwTDggOFpNOCAwTDAgOFoiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2Utb3BhY2l0eT0iMC4yIj48L3BhdGg+Cjwvc3ZnPg==')]">
+                    </div>
+                    <div class="relative z-10">
+                        <h2
+                            class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-6 flex items-center gap-3">
+                            <span class="material-symbols-outlined text-4xl">person_search</span>
+                            Sobre Mim
+                        </h2>
+                        <p class="font-body-lg text-body-lg mb-6 text-on-primary/90 leading-relaxed">
+                            Apaixonada por tecnologia, aprendizado contínuo e desenvolvimento de software.
+                            Acredito que pequenos avanços constroem grandes resultados e que dedicação, criatividade e código de qualidade fazem a diferença. 
+                        </p>
+                        <p class="font-body-lg text-body-lg text-on-primary/90 leading-relaxed">
+                            Busco evoluir profissionalmente, contribuir com meus conhecimentos e desenvolver soluções que gerem impacto positivo na vida das pessoas.
+                        </p>
+                    </div>
+                </div>
+                <!-- Contato Bento Box -->
+                <div class="bg-surface-container-lowest rounded-2xl p-8 border border-primary-fixed/30 shadow-md flex flex-col justify-between"
+                    id="contato">
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Vamos conversar?</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-8">Estou sempre aberta para
+                            discutir novos projetos, ideias criativas ou oportunidades de ser parte de suas visões.</p>
+                    </div>
+                    <div class="space-y-4">
+                        <a class="flex items-center gap-2 p-4 rounded-xl bg-surface-container hover:bg-primary-fixed/30 transition-colors group"
+                            href="mailto:Kasantos2403@outlook.com">
+                            <div
+                                class="bg-primary/10 p-3 rounded-full text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+                                <span class="material-symbols-outlined"
+                                    style="font-variation-settings: 'FILL' 1;">mail</span>
+                            </div>
+                            <div>
+                                <p class="font-label-md text-label-md text-on-surface">Email</p>
+                                <p class="font-body-md text-body-md text-on-surface-variant text-sm">Kasantos2403@outlook.com</p>
+                            </div>
+                        </a>
+                        <a class="flex items-center gap-2 p-4 rounded-xl bg-surface-container hover:bg-primary-fixed/30 transition-colors group"
+                            href="https://www.linkedin.com/in/karina-santos02/">
+                            <div
+                                class="bg-primary/10 p-3 rounded-full text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+                                <span class="material-symbols-outlined"
+                                    style="font-variation-settings: 'FILL' 1;">link</span>
+                            </div>
+                            <div>
+                                <p class="font-label-md text-label-md text-on-surface">LinkedIn</p>
+                                <p class="font-body-md text-body-md text-on-surface-variant text-sm">/in/karina-santos02</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="w-full py-xl bg-surface-container dark:bg-surface-container-highest flat no shadows flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto px-gutter">
+        <div class="mb-8 md:mb-0 text-center md:text-left">
+            <a class="font-headline-md text-headline-md font-extrabold text-primary mb-2 block" href="#">
+                Portfólio da Karina
+            </a>
+            <p class="font-body-md text-body-md text-on-surface-variant">
+                © 2026 Karina
+            </p>
+        </div>
+        <div class="flex gap-6">
+            <a class="text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100 font-label-md text-label-md"
+                href="https://github.com/KaSantos0100">GitHub</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100 font-label-md text-label-md"
+                href="https://www.linkedin.com/in/karina-santos02/">LinkedIn</a>
+        </div>
+    </footer>
+</body>
+
+</html>
